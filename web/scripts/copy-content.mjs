@@ -1,4 +1,4 @@
-// Copies the lessons (../Lessons) into ./content before a
+// Copies the lessons (../Lessons) and money notes (../MoneyNotes) into ./content before a
 // build, so the deployed app (Vercel) carries them. The Lessons folder stays the
 // one master copy; ./content is generated and not kept in git.
 import fs from "node:fs";
@@ -19,4 +19,6 @@ if (!fs.existsSync(path.join(src, "Lessons"))) {
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(out, { recursive: true });
 fs.cpSync(path.join(src, "Lessons"), path.join(out, "Lessons"), { recursive: true });
-console.log(`copy-content: copied ${fs.readdirSync(path.join(out, "Lessons")).length} lesson files into ./content`);
+// The 85 money notes (../MoneyNotes, published from Projects/money.notes).
+if (fs.existsSync(path.join(src, "MoneyNotes"))) fs.cpSync(path.join(src, "MoneyNotes"), path.join(out, "MoneyNotes"), { recursive: true });
+console.log(`copy-content: copied ${fs.readdirSync(path.join(out, "Lessons")).length} lesson files and ${fs.existsSync(path.join(out, "MoneyNotes")) ? 85 : 0} money notes into ./content`);

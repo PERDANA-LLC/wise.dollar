@@ -36,7 +36,10 @@ function fixLinks(html: string) {
     const n = name.match(/^Lesson-(\d+)/);
     if (n) return `href="/lessons/${Number(n[1])}"`;
         return `href="#"`;
-  }).replace(/<a href="http/g, '<a target="_blank" rel="noopener" href="http');
+  })
+    // Money note sites (money.N) open inside the app.
+    .replace(/href="https:\/\/perdana-llc\.github\.io\/money\.(\d+)\/?"/g, 'href="/notes/$1"')
+    .replace(/<a href="http/g, '<a target="_blank" rel="noopener" href="http');
 }
 
 export const md = (text: string) => fixLinks(marked.parse(text, { async: false }) as string);

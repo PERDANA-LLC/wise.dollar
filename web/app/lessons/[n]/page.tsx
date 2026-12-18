@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getLesson, getLessons } from "@/lib/lessons";
 import { currentUser } from "@/lib/auth";
+import { getNotes } from "@/lib/notes";
 import { Quiz } from "./Quiz";
 
 export default async function LessonPage({ params, searchParams }:
@@ -15,6 +16,7 @@ export default async function LessonPage({ params, searchParams }:
   const i = all.findIndex((l) => l.id === lesson.id);
   const prev = all[i - 1], next = all[i + 1];
   const quiz = tab === "quiz";
+  const notes = getNotes().filter((x) => x.lessons.some((l) => l.id === lesson.id));
 
   return (
     <div className="wrap">
@@ -35,6 +37,7 @@ export default async function LessonPage({ params, searchParams }:
         <div className="reader">
           <aside className="toc">
             {lesson.sections.map((s) => <a key={s.id} href={`#${s.id}`}>{s.title}</a>)}
+            {notes.length > 0 && <a href="#money-notes">Money notes ({notes.length})</a>}
             <a href="?tab=quiz"><b>Take the quiz →</b></a>
           </aside>
           <article className="prose">
@@ -45,6 +48,13 @@ export default async function LessonPage({ params, searchParams }:
                 <div dangerouslySetInnerHTML={{ __html: s.html }} />
               </section>
             ))}
+            {notes.length > 0 && (
+              <section id="money-notes">
+                <h2>The money notes behind this lesson</h2>
+                <p className="muted">This lesson is built from these {notes.length} video summaries. Read them as written; the lesson above adds the Wise Dollar check.</p>
+                <ul>{notes.map((x) => <li key={x.n}><Link href={`/notes/${x.n}`}>{x.n}. {x.title}</Link></li>)}</ul>
+              </section>
+            )}
             <p><Link href={`/lessons/${lesson.id}?tab=quiz`} className="btn">Take the quiz</Link></p>
           </article>
         </div>

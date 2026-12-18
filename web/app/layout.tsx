@@ -21,6 +21,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               <Link href="/plan">Calculator</Link>
               <Link href="/plan/compare">Compare</Link>
               <Link href="/lessons">Learn</Link>
+              <Link href="/notes">Money notes</Link>
               <Link href="/pricing">Pricing</Link>
               {user ? (
                 <>

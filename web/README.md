@@ -15,6 +15,8 @@ Started 2026-12-18. Next.js 16 (App Router, TypeScript), built like ../../wise.a
 
 The math in `lib/engine.ts` is a line-for-line port of the Wise Dollar Mac app's engine. `npm run check` prints the Concept.md worked example; it matches the Mac app exactly (payment $1,995.91, payoff 247 months, $151,521 interest saved, biweekly 285 months).
 
+- **Money notes (/notes)**: all 85 of Thomas's money video summary notes (MoneyNotes/ at the repo root, published from his brain with the same cleanup as the public money.N sites): search, filter by lesson, each note with its video link and the lessons that use it. Lessons 9 to 17 list the notes they are built from.
+
 ## Run it on this Mac
 
 ```bash
