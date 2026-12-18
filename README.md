@@ -9,7 +9,6 @@ Education and scenario planning only, not financial, tax or legal advice. Rates 
 ## What is here
 
 - `web/`: the Wise Dollar web app (Next.js). See `web/README.md`.
-- `MoneyNotes/`: the 85 money notes (video summaries) the web app shows under Money notes; `notes.json` lists them with their video links and the lessons that use them.
 - `Lessons/`: the Wise Dollar Learn lessons, one Markdown file each, with a quiz and answer key. The web app reads them.
 
 ## Run the web app
