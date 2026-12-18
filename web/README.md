@@ -10,7 +10,7 @@ Started 2026-12-18. Next.js 16 (App Router, TypeScript), built like ../../wise.a
   - Compare paths: 13 version-1 paths, net worth chart, scorecard (worst/best, mortgage-free date, interest saved, money you can reach in years 1/5/10), trade-offs, IUL questions.
   - What-if timeline, Next-dollar ladder, Cash flow and budget (3 budget styles, sinking funds, 12-month forecast with three-paycheck months, bank CSV plan vs actual read in the browser only), Debt check, Find your extra $, Rates & assumptions.
   - Stewardship mode (KJV) toggle.
-- **Learn**: the 8 lessons from ../Lessons with quizzes; signed-in learners' scores are saved. "Notes for Thomas" sections are hidden.
+- **Learn**: the 17 lessons from ../Lessons (1-8 webinar, 9-17 from the money notes) with quizzes; signed-in learners' scores are saved. "Notes for Thomas" sections are hidden.
 - **My plan dashboard**: saved plan summary, next ladder step, lesson progress.
 
 The math in `lib/engine.ts` is a line-for-line port of the Wise Dollar Mac app's engine. `npm run check` prints the Concept.md worked example; it matches the Mac app exactly (payment $1,995.91, payoff 247 months, $151,521 interest saved, biweekly 285 months).

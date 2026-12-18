@@ -2,7 +2,7 @@
 
 Pay down the mortgage, or put that same extra money to work? Wise Dollar answers that question for one family's real numbers, side by side, honestly: extra principal versus an index fund, a fixed annuity (MYGA), an indexed universal life policy (IUL), Treasuries, I bonds, high-yield savings, CDs, money market, T-bills, biweekly payments and paying other debts first. Same dollars, same years, after tax, with the trade-offs in plain words.
 
-Version 1, "Decide": the side-by-side comparison, a what-if timeline, a debt-free countdown, the next-dollar ladder, cash flow and budget, a debt check (good, gray or bad debt), "find your extra $", eight short lessons with quizzes, and an optional KJV stewardship mode.
+Version 1, "Decide": the side-by-side comparison, a what-if timeline, a debt-free countdown, the next-dollar ladder, cash flow and budget, a debt check (good, gray or bad debt), "find your extra $", seventeen short lessons with quizzes, and an optional KJV stewardship mode.
 
 Education and scenario planning only, not financial, tax or legal advice. Rates in the app are from December 2026 sources; recheck before deciding. Wise Dollar sells no insurance or annuities and takes no commissions.
 

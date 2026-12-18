@@ -11,7 +11,7 @@ export default async function Lessons() {
   return (
     <div className="wrap">
       <h1>Wise Dollar Learn</h1>
-      <p className="muted">Eight lessons from Thomas's Personal Finance webinar. Each has a short read, a “Try it in Wise Dollar” box and a 5-question quiz. Education only, not financial, tax or legal advice.</p>
+      <p className="muted">Lessons 1 to 8 come from Thomas's Personal Finance webinar; lessons 9 to 17 from his money notes on Robert Kiyosaki, Tom Wheelwright, Warren Buffett and others, each with a Wise Dollar check of the risks and numbers. Each has a short read, a “Try it in Wise Dollar” box and a 5-question quiz. Education only, not financial, tax or legal advice.</p>
       <div className="grid">
         {getLessons().map((l) => { const p = progress.get(l.id); return (
           <Link key={l.id} href={`/lessons/${l.id}`} className="card lessonrow">

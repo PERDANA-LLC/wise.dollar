@@ -67,7 +67,7 @@ export default function Overview() {
           ["3. Find your extra $", "PMI, insurance, refinance, balance transfer and more.", "/plan/find"],
           ["4. Climb the ladder", "Where the next dollar goes, in order.", "/plan/ladder"],
           ["5. Compare the paths", "House vs index fund, annuity, IUL, bonds and savings.", "/plan/compare"],
-          ["6. Learn the why", "Eight short lessons with quizzes.", "/lessons"]].map(([t, d, h]) => (
+          ["6. Learn the why", "Seventeen short lessons with quizzes.", "/lessons"]].map(([t, d, h]) => (
           <Link key={h} href={h} className="card"><b>{t}</b><p className="muted" style={{ margin: "4px 0 0" }}>{d}</p></Link>
         ))}
       </div>

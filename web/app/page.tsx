@@ -30,7 +30,7 @@ export default function Home() {
           ["💳 Debt check", "Good, gray or bad debt by rate and purpose, and the fastest payoff order.", "/plan/debts"],
           ["🔍 Find your extra $", "Drop PMI, shop insurance, appeal property tax, refinance, balance transfer.", "/plan/find"],
           ["⏱️ What-if timeline", "Slide to any year and see where each path stands.", "/plan/timeline"],
-          ["🎓 Wise Dollar Learn", "Eight short lessons with quizzes: money, banks, cash flow, velocity banking and more.", "/lessons"],
+          ["🎓 Wise Dollar Learn", "Seventeen short lessons with quizzes: money, banks, debt and leverage, taxes, real estate, stocks and more.", "/lessons"],
           ["📖 Stewardship mode", "Optional KJV verses beside each tool, for families who want them.", "/plan"]].map(([t, d, h]) => (
           <Link key={t} href={h} className="card"><b>{t}</b><p className="muted" style={{ margin: "4px 0 0" }}>{d}</p></Link>
         ))}

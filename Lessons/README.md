@@ -15,4 +15,22 @@ Audience: adults, GED reading level. Every lesson: main idea, KJV stewardship ve
 | 7 | [Tax-Incentivized Assets and Building Systems](Lesson-07-Tax-Incentivized-Assets-and-Build-Systems.md) | Tax-Incentivized Asset + Build System |
 | 8 | [Cash-Out Refinance](Lesson-08-Cash-Out-Refinance.md) | Cash Out Refinance |
 
+## Lessons 9 to 17: from Thomas's money notes (added 2026-12-18)
+
+Built from the 85 money notes (bullet summaries of Robert Kiyosaki, Tom Wheelwright, Ken McElroy, Warren Buffett and related YouTube videos; sites https://perdana-llc.github.io/money.1/ to money.85, index in ../../money.notes/INDEX.md), grouped by theme instead of one lesson per video. Each lesson explains the teaching in Claude's own words, then a "Wise Dollar check" with the risks and the numbers. Same format as lessons 1 to 8; every KJV verse checked word for word on 2026-12-18. Sources are listed in each lesson's notes.
+
+| # | Lesson | Main money notes |
+|---|---|---|
+| 9 | [Rich Dad Thinking: Assets, Liabilities and Financial IQ](Lesson-09-Rich-Dad-Thinking-Assets-Liabilities-Financial-IQ.md) | 1, 13, 14, 24, 36, 41, 47, 48, 52, 54, 55, 63, 64, 76, 79, 82 |
+| 10 | [The Cash Flow Quadrant and Building Systems](Lesson-10-Cash-Flow-Quadrant-and-Building-Systems.md) | 10, 14, 16, 38, 45, 46, 50, 61, 62, 64, 83 |
+| 11 | [Good Debt, Bad Debt and Leverage](Lesson-11-Good-Debt-Bad-Debt-and-Leverage.md) | 17, 18, 20, 27, 29, 30, 33, 59, 70, 74, 75, 81 |
+| 12 | [How Money Is Made: Banks, Inflation and "Fake Money"](Lesson-12-How-Money-Is-Made-Banks-Inflation-Fake-Money.md) | 4, 6, 21, 25, 67, 69, 77, 78 |
+| 13 | [Infinite Banking and Private Family Banking](Lesson-13-Infinite-Banking-and-Private-Family-Banking.md) | 5, 25, 40, 62, 72, 73 |
+| 14 | [Tax-Free Wealth: How the Tax Code Rewards Owners and Investors](Lesson-14-Tax-Free-Wealth-How-the-Tax-Code-Rewards-Owners.md) | 8, 15, 26, 34, 56, 57, 58, 68, 75, 85 |
+| 15 | [Real Estate with Little or No Money Down](Lesson-15-Real-Estate-With-Little-or-No-Money-Down.md) | 11, 19, 22, 32, 33, 50, 51, 53, 59, 60, 65 |
+| 16 | [Stocks, Dividends and Value Investing](Lesson-16-Stocks-Dividends-and-Value-Investing.md) | 2, 17, 23, 28, 35, 71, 80 |
+| 17 | [Pay Off the Mortgage or Invest? And Real Estate vs Stocks](Lesson-17-Pay-Off-the-Mortgage-or-Invest-and-Real-Estate-vs-Stocks.md) | 31, 37, 42, 43, 44 |
+
+Business finance (money.7), AI business buying (money.3) and Ramsey vs Kiyosaki (money.9) are already covered by lessons 5 and 6. Lessons 13 and 14 need a review by a CPA or insurance professional before classroom use.
+
 Open questions for Thomas: what "1% Club" and "MPI 2.0" mean in your webinar (best guesses are used and flagged), and whether you have a recording or notes to add your own stories.
